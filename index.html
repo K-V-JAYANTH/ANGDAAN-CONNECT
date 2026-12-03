@@ -1,0 +1,847 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ANGDAAN CONNECT — Unified Organ, Tissue &amp; Whole-Body Donation Hub</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4232222576f2ab96===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#983224',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B84A39',
+        'light-on-primary-container': '#FFEDEA',
+        'light-secondary': '#356856',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B5EBD5',
+        'light-on-secondary-container': '#1A4F3F',
+        'light-tertiary': '#005F5E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#007A79',
+        'light-on-tertiary-container': '#ABFFFD',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#241917',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#EAD5D2',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0EE',
+        'light-surface-container': '#FFE9E5',
+        'light-surface-container-high': '#F9E4E0',
+        'light-surface-container-highest': '#F3DEDA',
+        'light-on-surface': '#241917',
+        'light-surface-variant': '#FBDCD6',
+        'light-on-surface-variant': '#57423E',
+        'light-outline': '#8A716D',
+        'light-outline-variant': '#DEC0BB',
+        'light-inverse-surface': '#3A2D2B',
+        'light-inverse-on-surface': '#FFEDEA',
+        'light-inverse-primary': '#FFB4A7',
+        'dark-primary': '#FFB4A7',
+        'dark-on-primary': '#640C04',
+        'dark-primary-container': '#B84A39',
+        'dark-on-primary-container': '#FFEDEA',
+        'dark-secondary': '#9CD2BC',
+        'dark-on-secondary': '#00382A',
+        'dark-secondary-container': '#1D5241',
+        'dark-on-secondary-container': '#8EC3AE',
+        'dark-tertiary': '#7AD5D4',
+        'dark-on-tertiary': '#003736',
+        'dark-tertiary-container': '#007A79',
+        'dark-on-tertiary-container': '#ABFFFD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1B110F',
+        'dark-on-background': '#F3DEDA',
+        'dark-surface': '#1B110F',
+        'dark-surface-dim': '#1B110F',
+        'dark-surface-bright': '#433634',
+        'dark-surface-container-lowest': '#150C0A',
+        'dark-surface-container-low': '#241917',
+        'dark-surface-container': '#281D1B',
+        'dark-surface-container-high': '#332725',
+        'dark-surface-container-highest': '#3F3230',
+        'dark-on-surface': '#F3DEDA',
+        'dark-surface-variant': '#57423E',
+        'dark-on-surface-variant': '#DEC0BB',
+        'dark-outline': '#A58B86',
+        'dark-outline-variant': '#57423E',
+        'dark-inverse-surface': '#F3DEDA',
+        'dark-inverse-on-surface': '#3A2D2B',
+        'dark-inverse-primary': '#A43B2C',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Newsreader"', 'sans-serif'],
+        'headline': ['"Newsreader"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,600;1,6..72,600&amp;family=Red+Hat+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-[1024px] antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Utility Bar -->
+    <div class="bg-light-inverse-surface text-light-inverse-on-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-2 flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="24/7 Desk Active" class="inline-block w-2.5 h-2.5 rounded-full bg-light-secondary-container"></span>
+          <span class="font-mono text-label-sm tabular-nums" data-design-text-token="label-sm" data-i18n="helplineBanner">
+            24/7 NATIONAL HELPLINE: 1800-11-4770 (NOTTO)
+          </span>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <span class="font-body text-body-sm text-light-inverse-on-surface opacity-80" data-design-text-token="body-sm" data-i18n="langLabel">Language:</span>
+          <div class="inline-flex items-center gap-gutter-xs" role="group" aria-label="Select language">
+            <button type="button" data-lang="en" class="lang-btn px-2.5 py-0.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change">English</button>
+            <button type="button" data-lang="hi" class="lang-btn px-2.5 py-0.5 rounded-full text-light-inverse-on-surface hover:bg-light-primary-container font-label text-label-md transition-colors duration-state-change">हिन्दी</button>
+            <button type="button" data-lang="ta" class="lang-btn px-2.5 py-0.5 rounded-full text-light-inverse-on-surface hover:bg-light-primary-container font-label text-label-md transition-colors duration-state-change">தமிழ்</button>
+            <button type="button" data-lang="mr" class="lang-btn px-2.5 py-0.5 rounded-full text-light-inverse-on-surface hover:bg-light-primary-container font-label text-label-md transition-colors duration-state-change">मराठी</button>
+            <button type="button" data-lang="bn" class="lang-btn px-2.5 py-0.5 rounded-full text-light-inverse-on-surface hover:bg-light-primary-container font-label text-label-md transition-colors duration-state-change">বাংলা</button>
+            <button type="button" data-lang="kn" class="lang-btn px-2.5 py-0.5 rounded-full text-light-inverse-on-surface hover:bg-light-primary-container font-label text-label-md transition-colors duration-state-change">ಕನ್ನಡ</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Header Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-4 flex items-center justify-between gap-gutter-md">
+        <a href="#top" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded">
+          <div class="w-10 h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">volunteer_activism</span>
+          </div>
+          <div class="flex flex-col shrink-0">
+            <span class="font-headline text-title-lg text-light-on-surface tracking-tight" data-design-text-token="title-lg" data-i18n="brandTitle">ANGDAAN CONNECT</span>
+            <span class="font-mono text-label-sm text-light-secondary" data-design-text-token="label-sm" data-i18n="brandSub">UNIFIED DONATION NETWORK</span>
+          </div>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-gutter-md shrink-0" aria-label="Primary navigation">
+          <a href="#pathways" data-jump-tab="pledge" data-i18n="navPledge" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Pledge</a>
+          <a href="#pathways" data-jump-tab="living" data-i18n="navLiving" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Living Donor</a>
+          <a href="#pathways" data-jump-tab="homedeath" data-i18n="navHomeDeath" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Home Death</a>
+          <a href="#pathways" data-jump-tab="wholebody" data-i18n="navWholeBody" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Whole-Body</a>
+          <a href="#institutions" data-i18n="navHospitals" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Hospitals</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <button type="button" id="open-homedeath-top" class="hidden sm:inline-flex items-center justify-center gap-gutter-xs px-4 py-2.5 rounded bg-light-surface-container-lowest text-light-error border border-light-error font-label text-label-lg hover:bg-light-error-container hover:text-light-on-error-container transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">emergency</span>
+            <span id="nav-urgent-label" data-design-text-token="label-lg">Home Death</span>
+          </button>
+          <!-- COMPONENT: button-with-icon -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" id="hero-pledge-btn" class="inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">verified_user</span>
+            <span id="nav-pledge-label" data-design-text-token="label-lg">Pledge Now</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Hero Section: Asymmetric 60/40 Editorial + AI Triage -->
+      <section class="max-w-7xl mx-auto px-page-margin py-12 lg:py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left 60% (7 cols): Editorial Headline + AI Guidance Assistant -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <!-- COMPONENT: badge-status -->
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-label-sm">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">verified</span>
+                <span data-design-text-token="label-sm" data-i18n="heroBadge">THOA 1994 &amp; NOTTO ALIGNED</span>
+              </span>
+              <span class="font-mono text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm" data-i18n="heroSubBadge">
+                ORGAN · TISSUE · WHOLE-BODY
+              </span>
+            </div>
+
+            <h1 id="hero-title" data-i18n="heroTitle" class="font-headline text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+              One trusted bridge for organ, tissue, and whole-body donation in India.
+            </h1>
+
+            <p id="hero-subtitle" data-i18n="heroSubtitle" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              Navigate official NOTTO pledges, living donor rules, 24/7 home-death preservation steps, and authorised medical institutions—in your language, without scattered portals.
+            </p>
+
+            <!-- AI-Powered Donation Awareness & Triage Box -->
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-light-tertiary text-headline-md" aria-hidden="true">auto_awesome</span>
+                  <h2 id="ai-box-title" data-i18n="aiBoxTitle" class="font-title text-title-md text-light-on-surface">AI Donation Guidance Assistant</h2>
+                </div>
+                <span data-i18n="aiVerifiedBadge" class="font-mono text-label-sm text-light-tertiary" data-design-text-token="label-sm">INSTANT VERIFIED ANSWERS</span>
+              </div>
+
+              <form id="ai-query-form" class="flex flex-col sm:flex-row gap-gutter-sm">
+                <label class="flex-1 relative flex items-center" data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon">
+                  <span class="sr-only">Ask about organ, tissue, or whole-body donation</span>
+                  <span aria-hidden="true" class="material-symbols-outlined absolute left-3.5 text-light-outline text-title-lg">search</span>
+                  <input id="ai-query-input" data-i18n-placeholder="aiPlaceholder" type="text" placeholder="Ask: How do I pledge organs, or what to do after a death at home?" class="w-full pl-11 pr-4 py-3 rounded bg-light-surface border border-light-outline-variant text-light-on-surface placeholder:text-light-outline font-body text-body-md focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </label>
+                <button type="submit" class="inline-flex items-center justify-center gap-gutter-xs px-5 py-3 rounded bg-light-tertiary text-light-on-tertiary font-label text-label-lg hover:bg-light-tertiary-container transition-colors duration-state-change shrink-0">
+                  <span data-design-text-token="label-lg" data-i18n="aiAskBtn">Ask Assistant</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </form>
+
+              <!-- Quick Prompt Chips -->
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-i18n="aiTryLabel">Try:</span>
+                <button type="button" data-prompt="pledge" data-i18n="chipPledge" class="ai-chip px-3 py-1.5 rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface font-body text-body-sm hover:border-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  Official NOTTO Form 7 pledge?
+                </button>
+                <button type="button" data-prompt="homedeath" data-i18n="chipHomeDeath" class="ai-chip px-3 py-1.5 rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface font-body text-body-sm hover:border-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  Home-death eye donation window?
+                </button>
+                <button type="button" data-prompt="living" data-i18n="chipLiving" class="ai-chip px-3 py-1.5 rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface font-body text-body-sm hover:border-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  Living kidney donor legal rules?
+                </button>
+                <button type="button" data-prompt="wholebody" data-i18n="chipWholeBody" class="ai-chip px-3 py-1.5 rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface font-body text-body-sm hover:border-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  Whole-body medical college NOC?
+                </button>
+              </div>
+
+              <!-- Live AI Answer Output -->
+              <div id="ai-response-box" class="bg-light-surface-container-low border border-light-outline-variant rounded p-4 flex flex-col gap-gutter-sm">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <span id="ai-response-tag" data-i18n="aiDefaultTag" class="font-mono text-label-sm text-light-secondary">GUIDANCE · OFFICIAL PLEDGE</span>
+                  <span id="ai-mode-badge" data-i18n="aiModeDefault" class="font-mono text-label-sm text-light-on-surface-variant">Demo Mode (Grounded KB)</span>
+                </div>
+                <p id="ai-response-text" data-i18n="aiDefaultText" class="font-body text-body-md text-light-on-surface text-pretty">
+                  Any Indian citizen aged 18+ can pledge organs and tissues online via Form 7 at notto.abdm.gov.in. A pledge expresses your wishes, while prescribed family consent and medical/legal processes still apply after death.
+                </p>
+                <div id="ai-citations" class="flex flex-wrap items-center gap-gutter-xs pt-1">
+                  <a href="https://notto.abdm.gov.in/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-mono text-label-sm text-light-tertiary hover:border-light-primary">
+                    <span data-i18n="aiDefaultCite">NOTTO Pledge Portal (Checked 2026-12-03)</span>
+                    <span class="material-symbols-outlined text-body-sm" aria-hidden="true">open_in_new</span>
+                  </a>
+                </div>
+                <p id="ai-disclaimer" data-i18n="aiDisclaimer" class="font-body text-body-sm text-light-on-surface-variant border-t border-light-outline-variant pt-2">
+                  Informational guidance only — not medical, diagnostic, or legal advice.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right 40% (5 cols): Editorial Illustration + Urgent Home-Death Triage Card -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+              <img src="./images/family-donation-illustration.jpeg" alt="Illustration of families, healthcare workers, and community members connected by a ribbon, representing organ donation and the gift of life" class="w-full h-auto max-h-[520px] object-contain bg-[#fff4e6]">
+              <div class="p-4 border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm bg-light-surface-container-lowest">
+                <div class="flex flex-col">
+                  <span class="font-title text-title-md text-light-on-surface" data-i18n="donorLivesTitle">1 Donor = Up to 8 Lives</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-i18n="donorLivesSub">Plus corneas, skin, bone &amp; heart valves</span>
+                </div>
+                <span class="font-mono text-label-sm text-light-secondary px-2.5 py-1 rounded-full bg-light-secondary-container shrink-0" data-i18n="verifiedDataBadge">VERIFIED DATA</span>
+              </div>
+            </div>
+
+            <!-- Urgent 24/7 Home-Death Reporting Card -->
+            <article data-component-id="card-urgent-action" data-component-type="card" data-component-variant="filled" class="bg-light-error-container border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <!-- COMPONENT: badge-error -->
+                  <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center gap-gutter-xs px-2.5 py-1 rounded-full bg-light-error text-light-on-error font-mono text-label-sm w-fit">
+                    <span data-design-text-token="label-sm" data-i18n="urgentBadge">URGENT · 6 HR GOLDEN WINDOW</span>
+                  </span>
+                  <h3 id="urgent-card-title" data-i18n="urgentTitle" class="font-headline text-headline-md text-light-on-error-container" data-design-text-token="headline-md">
+                    Dealing with a death at home?
+                  </h3>
+                </div>
+                <span class="material-symbols-outlined text-light-error text-headline-lg shrink-0" aria-hidden="true">emergency_home</span>
+              </header>
+              <p id="urgent-card-body" data-i18n="urgentBody" class="font-body text-body-md text-light-on-error-container text-pretty" data-design-text-token="body-md">
+                Eye, skin, and whole-body donation remain possible after a home death if reported within 6 hours. Get step-by-step preservation instructions and nearest retrieval team contact.
+              </p>
+              <footer class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <button type="button" id="open-homedeath-hero" class="inline-flex items-center justify-center gap-gutter-xs px-4 py-2.5 rounded bg-light-error text-light-on-error font-label text-label-lg hover:bg-light-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">support_agent</span>
+                  <span data-design-text-token="label-lg" data-i18n="urgentCta">Open Home-Death Guide</span>
+                </button>
+                <span class="font-mono text-label-sm text-light-on-error-container tabular-nums" data-i18n="eyeBankLabel">EYE BANK: 1919</span>
+              </footer>
+            </article>
+          </div>
+        </div>
+        <div id="show-more-wrap" class="hidden justify-center pt-2">
+          <button type="button" id="show-more-inst-btn" class="px-6 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-lg text-light-on-surface hover:border-light-primary transition-colors duration-state-change">
+            Show All Matching Hospitals
+          </button>
+        </div>
+      </section>
+
+      <!-- Section 2: Interactive 4-Pathway Triage Workspace -->
+      <section id="pathways" class="bg-light-surface-container-low border-y border-light-outline-variant py-14">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-lg">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs max-w-2xl">
+              <span class="font-mono text-label-sm text-light-primary" data-i18n="pathwaysEyebrow">UNIFIED DONATION PATHWAYS</span>
+              <h2 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface text-balance" data-i18n="pathwaysHeading">
+                Every donation pathway, clearly explained
+              </h2>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-md" data-i18n="pathwaysSub">
+              Select a pathway below to inspect legal requirements, medical windows, and official forms.
+            </p>
+          </div>
+
+          <!-- COMPONENT: tabs-horizontal -->
+          <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full flex flex-col gap-gutter-lg">
+            <div role="tablist" aria-label="Donation pathways" class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-sm p-1.5 rounded-md bg-light-surface-container border border-light-outline-variant">
+              <button role="tab" id="tab-pledge" aria-selected="true" aria-controls="panel-pledge" tabindex="0" class="pathway-tab flex items-center justify-center gap-gutter-xs px-4 py-3 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">assignment_turned_in</span>
+                <span data-design-text-token="label-lg" data-i18n="tabPledge">Official Pledge</span>
+              </button>
+              <button role="tab" id="tab-living" aria-selected="false" aria-controls="panel-living" tabindex="-1" class="pathway-tab flex items-center justify-center gap-gutter-xs px-4 py-3 rounded text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                <span data-design-text-token="label-lg" data-i18n="tabLiving">Living Donation</span>
+              </button>
+              <button role="tab" id="tab-homedeath" aria-selected="false" aria-controls="panel-homedeath" tabindex="-1" class="pathway-tab flex items-center justify-center gap-gutter-xs px-4 py-3 rounded text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">emergency</span>
+                <span data-design-text-token="label-lg" data-i18n="tabHomeDeath">Home-Death Guide</span>
+              </button>
+              <button role="tab" id="tab-wholebody" aria-selected="false" aria-controls="panel-wholebody" tabindex="-1" class="pathway-tab flex items-center justify-center gap-gutter-xs px-4 py-3 rounded text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">school</span>
+                <span data-design-text-token="label-lg" data-i18n="tabWholeBody">Whole-Body Donation</span>
+              </button>
+            </div>
+
+            <!-- Panel 1: Official Pledge -->
+            <div role="tabpanel" id="panel-pledge" aria-labelledby="tab-pledge" tabindex="0" class="pathway-panel bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl">
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+                <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+                  <span class="font-mono text-label-sm text-light-secondary" data-i18n="p1Eyebrow">NOTTO FORM 7 · NATIONAL REGISTRY</span>
+                  <h3 class="font-headline text-headline-lg text-light-on-surface" data-i18n="p1Title">Pledge Organs &amp; Tissues Officially</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-i18n="p1Desc">
+                    Register your intent under the Transplantation of Human Organs and Tissues Act (THOA). Receive a verified digital Donor Card linked to your ABHA or Aadhaar ID, and share it with your family so your wishes are honoured.
+                  </p>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-2">
+                    <div class="p-4 rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+                      <span class="font-mono text-label-sm text-light-primary" data-i18n="p1S1Label">STEP 01</span>
+                      <span class="font-title text-title-md text-light-on-surface" data-i18n="p1S1Title">Choose Organs &amp; Tissues</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-i18n="p1S1Desc">Select kidneys, liver, heart, lungs, corneas, skin, or bone.</span>
+                    </div>
+                    <div class="p-4 rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+                      <span class="font-mono text-label-sm text-light-primary" data-i18n="p1S2Label">STEP 02</span>
+                      <span class="font-title text-title-md text-light-on-surface" data-i18n="p1S2Title">Verify &amp; Notify Family</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-i18n="p1S2Desc">Aadhaar/ABHA e-sign + mandatory next-of-kin witness notification.</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="lg:col-span-5 bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+                  <h4 class="font-title text-title-lg text-light-on-surface" data-i18n="p1SideTitle">Quick Pledge Readiness</h4>
+                  <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant">
+                    <li class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-light-secondary text-title-md" aria-hidden="true">check_circle</span>
+                      <span data-i18n="p1Li1">Indian resident aged 18 years or older</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-light-secondary text-title-md" aria-hidden="true">check_circle</span>
+                      <span data-i18n="p1Li2">Aadhaar or ABHA Health ID ready</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-light-secondary text-title-md" aria-hidden="true">check_circle</span>
+                      <span data-i18n="p1Li3">Next-of-kin contact for family consent</span>
+                    </li>
+                  </ul>
+                  <button type="button" id="panel-pledge-cta" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg" data-i18n="p1Cta">Generate Form 7 Checklist</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 2: Living Organ Donation -->
+            <div role="tabpanel" id="panel-living" aria-labelledby="tab-living" tabindex="0" hidden class="pathway-panel bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl">
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+                <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+                  <span class="font-mono text-label-sm text-light-secondary" data-i18n="p2Eyebrow">THOA 1994 · LIVING DONOR FRAMEWORK</span>
+                  <h3 class="font-headline text-headline-lg text-light-on-surface" data-i18n="p2Title">Living Organ Donation Guidance</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-i18n="p2Desc">
+                    Healthy adults can donate one kidney or a portion of their liver while alive. Indian law strictly prohibits commercial organ trade and defines clear approval pathways for near-relatives and swap-transplant pairs.
+                  </p>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-2">
+                    <div class="p-4 rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+                      <span class="font-mono text-label-sm text-light-secondary" data-i18n="p2S1Label">NEAR-RELATIVE</span>
+                      <span class="font-title text-title-md text-light-on-surface" data-i18n="p2S1Title">Parents, Siblings, Spouse, Children</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-i18n="p2S1Desc">Approved by the hospital Competent Authority via Form 1 &amp; relationship proof.</span>
+                    </div>
+                    <div class="p-4 rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+                      <span class="font-mono text-label-sm text-light-secondary" data-i18n="p2S2Label">OTHER THAN NEAR-RELATIVE</span>
+                      <span class="font-title text-title-md text-light-on-surface" data-i18n="p2S2Title">Authorization Committee Review</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-i18n="p2S2Desc">Requires Form 3, video-recorded interview, and proof of affection with no financial exchange.</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="lg:col-span-5 bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+                  <h4 class="font-title text-title-lg text-light-on-surface" data-i18n="p2SideTitle">Medical &amp; Legal Safeguards</h4>
+                  <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant">
+                    <li class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-light-secondary text-title-md" aria-hidden="true">shield</span>
+                      <span data-i18n="p2Li1">Independent medical fitness &amp; HLA cross-match</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-light-secondary text-title-md" aria-hidden="true">swap_horiz</span>
+                      <span data-i18n="p2Li2">Paired Kidney Exchange (Swap) supported</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-light-secondary text-title-md" aria-hidden="true">gavel</span>
+                      <span data-i18n="p2Li3">Zero-tolerance for commercial coercion</span>
+                    </li>
+                  </ul>
+                  <a href="#institutions" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-secondary text-light-on-secondary font-label text-label-lg hover:bg-light-tertiary transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg" data-i18n="p2Cta">Find Living Transplant Centres</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 3: Home-Death Reporting -->
+            <div role="tabpanel" id="panel-homedeath" aria-labelledby="tab-homedeath" tabindex="0" hidden class="pathway-panel bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl">
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+                <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+                  <span class="font-mono text-label-sm text-light-error" data-i18n="p3Eyebrow">24/7 GUIDED HOME-DEATH PROTOCOL</span>
+                  <h3 class="font-headline text-headline-lg text-light-on-surface" data-i18n="p3Title">What to Do When a Death Occurs at Home</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-i18n="p3Desc">
+                    While solid organs require hospital ICU ventilation, corneas (eyes), skin, and whole-body donation can be coordinated directly from home if acted upon within the golden window.
+                  </p>
+                  <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-2">
+                    <div class="p-4 rounded bg-light-error-container border border-light-outline-variant flex flex-col gap-gutter-xs">
+                      <span class="font-mono text-label-sm text-light-on-error-container tabular-nums" data-i18n="p3C1Time">0–6 HOURS</span>
+                      <span class="font-title text-title-md text-light-on-error-container" data-i18n="p3C1Title">Eye / Cornea Bank</span>
+                      <span class="font-body text-body-sm text-light-on-error-container" data-i18n="p3C1Desc">Switch off ceiling fan, close eyelids gently, place moist cotton.</span>
+                    </div>
+                    <div class="p-4 rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+                      <span class="font-mono text-label-sm text-light-primary tabular-nums" data-i18n="p3C2Time">0–6 HOURS</span>
+                      <span class="font-title text-title-md text-light-on-surface" data-i18n="p3C2Title">Skin Bank</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-i18n="p3C2Desc">Keep room cool; retrieval team visits home in 45–60 mins.</span>
+                    </div>
+                    <div class="p-4 rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+                      <span class="font-mono text-label-sm text-light-secondary tabular-nums" data-i18n="p3C3Time">6–8 HOURS</span>
+                      <span class="font-title text-title-md text-light-on-surface" data-i18n="p3C3Title">Whole-Body</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-i18n="p3C3Desc">Doctor death certificate + transport to registered Medical College.</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="lg:col-span-5 bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+                  <h4 class="font-title text-title-lg text-light-on-surface" data-i18n="p3SideTitle">Immediate Family Checklist</h4>
+                  <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant">
+                    <li class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-light-error text-title-md" aria-hidden="true">looks_one</span>
+                      <span data-i18n="p3Li1">Obtain registered doctor&#39;s Death Certificate (Form 4/4A)</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-light-error text-title-md" aria-hidden="true">looks_two</span>
+                      <span data-i18n="p3Li2">Keep deceased&#39;s Aadhaar &amp; next-of-kin ID ready</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-light-error text-title-md" aria-hidden="true">looks_3</span>
+                      <span data-i18n="p3Li3">Connect with nearest 24/7 Eye Bank or Anatomy Dept.</span>
+                    </li>
+                  </ul>
+                  <button type="button" id="open-homedeath-panel" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-error text-light-on-error font-label text-label-lg hover:bg-light-primary transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg" data-i18n="p3Cta">Launch Guided Home-Death Flow</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 4: Whole-Body Donation -->
+            <div role="tabpanel" id="panel-wholebody" aria-labelledby="tab-wholebody" tabindex="0" hidden class="pathway-panel bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl">
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+                <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+                  <span class="font-mono text-label-sm text-light-secondary" data-i18n="p4Eyebrow">ANATOMY ACT · MEDICAL EDUCATION &amp; RESEARCH</span>
+                  <h3 class="font-headline text-headline-lg text-light-on-surface" data-i18n="p4Title">Whole-Body Donation Institutional Connection</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-i18n="p4Desc">
+                    Whole-body donation (Dehdaan) empowers future Indian doctors and surgical research. Unlike organ pledges managed by NOTTO, whole-body pledges are registered directly with a Government or NMC-recognised Medical College Anatomy Department.
+                  </p>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-2">
+                    <div class="p-4 rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+                      <span class="font-mono text-label-sm text-light-secondary" data-i18n="p4S1Label">PRE-REGISTRATION</span>
+                      <span class="font-title text-title-md text-light-on-surface" data-i18n="p4S1Title">Anatomy Dept. Will Form</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-i18n="p4S1Desc">Submit 2 photos, ID proof, and 2 family witness signatures to your chosen college.</span>
+                    </div>
+                    <div class="p-4 rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+                      <span class="font-mono text-label-sm text-light-secondary" data-i18n="p4S2Label">FAMILY HANDOVER</span>
+                      <span class="font-title text-title-md text-light-on-surface" data-i18n="p4S2Title">Can Pair With Eye Donation</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-i18n="p4S2Desc">Eye donation can occur first at home, followed by dignified body handover.</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="lg:col-span-5 bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+                  <h4 class="font-title text-title-lg text-light-on-surface" data-i18n="p4SideTitle">When Colleges Cannot Accept</h4>
+                  <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant">
+                    <li class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-light-outline text-title-md" aria-hidden="true">info</span>
+                      <span data-i18n="p4Li1">Medico-legal / post-mortem cases</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-light-outline text-title-md" aria-hidden="true">info</span>
+                      <span data-i18n="p4Li2">Active infectious diseases (HIV, Hepatitis B/C, TB)</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-light-outline text-title-md" aria-hidden="true">info</span>
+                      <span data-i18n="p4Li3">Delay beyond 8 hours without cold preservation</span>
+                    </li>
+                  </ul>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <a href="#institutions" id="filter-colleges-link" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-secondary text-light-on-secondary font-label text-label-lg hover:bg-light-tertiary transition-colors duration-state-change">
+                      <span data-design-text-token="label-lg" data-i18n="p4Cta">Connect to Medical Colleges</span>
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                    </a>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-xs">
+                      <button type="button" id="open-enquiry-btn" class="inline-flex items-center justify-center gap-gutter-xs px-3 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+                        <span data-i18n="p4EnqBtn">Send Non-Binding Enquiry</span>
+                      </button>
+                      <button type="button" id="open-withdraw-btn" class="inline-flex items-center justify-center gap-gutter-xs px-3 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:border-light-primary transition-colors duration-state-change">
+                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">manage_search</span>
+                        <span data-i18n="p4WdBtn">Check / Withdraw Enquiry</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="show-more-wrap" class="hidden justify-center pt-2">
+          <button type="button" id="show-more-inst-btn" class="px-6 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-lg text-light-on-surface hover:border-light-primary transition-colors duration-state-change">
+            Show All Matching Hospitals
+          </button>
+        </div>
+      </section>
+
+      <!-- Section 3: Authorised Transplant Hospital & Institution Discovery -->
+      <section id="institutions" class="max-w-7xl mx-auto px-page-margin py-16 flex flex-col gap-gutter-lg">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <span class="font-mono text-label-sm text-light-secondary" data-i18n="dirEyebrow">VERIFIED INSTITUTIONAL DIRECTORY</span>
+            <h2 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface text-balance" data-i18n="dirHeading">
+              Authorised transplant hospitals &amp; medical colleges
+            </h2>
+          </div>
+
+          <div class="w-full lg:w-auto flex flex-col sm:flex-row gap-gutter-sm">
+            <!-- COMPONENT: input-field-text -->
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs sm:w-64">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md" data-i18n="dirSearchLabel">Filter by City, State or PIN</span>
+              <input id="hospital-search" data-i18n-placeholder="dirSearchPlaceholder" type="text" placeholder="e.g. Mumbai, Pune, Hyderabad, Kochi, Jaipur" class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface placeholder:text-light-outline font-body text-body-md focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <label class="flex flex-col gap-gutter-xs sm:w-52">
+              <span class="font-label text-label-md text-light-on-surface" data-i18n="dirProcLabel">Transplant / Procedure</span>
+              <select id="procedure-filter" class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option value="all" data-i18n="procAll">All Procedures</option>
+                <option value="kidney" data-i18n="procKidney">Kidney Transplant</option>
+                <option value="liver" data-i18n="procLiver">Liver Transplant</option>
+                <option value="heart" data-i18n="procHeart">Heart Transplant</option>
+                <option value="lung" data-i18n="procLung">Lung Transplant</option>
+                <option value="pancreas" data-i18n="procPancreas">Pancreas Transplant</option>
+                <option value="intestine" data-i18n="procIntestine">Intestine / Small Bowel</option>
+                <option value="cornea" data-i18n="procCornea">Cornea / Eye Bank</option>
+                <option value="skin" data-i18n="procSkin">Skin Bank</option>
+                <option value="hand" data-i18n="procHand">Hand Transplant</option>
+                <option value="retrieval" data-i18n="procRetrieval">Retrieval Centre (NTORC)</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <!-- Category Filter Chips (tabs-with-icon) -->
+        <div role="tablist" aria-label="Institution types" class="flex flex-wrap items-center gap-gutter-sm">
+          <button type="button" data-inst-filter="all" aria-selected="true" class="inst-filter-btn inline-flex items-center gap-gutter-xs px-4 py-2 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">domain</span>
+            <span data-i18n="catAll">All Authorised Centres</span>
+          </button>
+          <button type="button" data-inst-filter="transplant" aria-selected="false" class="inst-filter-btn inline-flex items-center gap-gutter-xs px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_hospital</span>
+            <span data-i18n="catTransplant">Transplant Hospitals</span>
+          </button>
+          <button type="button" data-inst-filter="eye" aria-selected="false" class="inst-filter-btn inline-flex items-center gap-gutter-xs px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+            <span data-i18n="catEye">Eye &amp; Tissue Banks</span>
+          </button>
+          <button type="button" data-inst-filter="college" aria-selected="false" class="inst-filter-btn inline-flex items-center gap-gutter-xs px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">school</span>
+            <span data-i18n="catCollege">Whole-Body Medical Colleges</span>
+          </button>
+        </div>
+
+        <!-- Verified Count & Coverage Bar -->
+        <div id="verified-summary-bar" class="px-4 py-2.5 rounded bg-light-surface-container-low border border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm font-mono text-label-sm text-light-on-surface-variant">
+          <span id="verified-count-label">Loading verified official hospitals...</span>
+          <span id="verified-coverage-note" class="text-light-secondary">VERIFIED ONLY · STATE SOTTO / ZTCC PORTALS</span>
+        </div>
+
+        <!-- Institution Grid -->
+        <div id="institution-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Card 1 -->
+          <article data-category="transplant" data-city="new delhi" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="inst-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-label-sm">NOTTO / ORBO</span>
+                <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums">NEW DELHI</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-light-on-surface">AIIMS — ORBO Centre</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">
+                Multi-organ transplant coordination, National Eye Bank, and 24/7 retrieval &amp; whole-body anatomy desk.
+              </p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-label-sm text-light-on-surface tabular-nums">011-2659-3444</span>
+              <button type="button" class="inst-connect-btn inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-primary-container" data-inst-name="AIIMS — ORBO Centre, New Delhi">
+                <span>View Desk</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Card 2 -->
+          <article data-category="transplant" data-city="bengaluru" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="inst-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-label-sm">JEEVASARTHAKATHE</span>
+                <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums">BENGALURU</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-light-on-surface">Victoria Hospital &amp; BMCRI</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">
+                State-authorised kidney &amp; liver transplant unit, Victoria Skin Bank, and BMCRI Anatomy Dept. for Dehdaan.
+              </p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-label-sm text-light-on-surface tabular-nums">080-2670-1150</span>
+              <button type="button" class="inst-connect-btn inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-primary-container" data-inst-name="Victoria Hospital &amp; BMCRI, Bengaluru">
+                <span>View Desk</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Card 3 -->
+          <article data-category="college" data-city="mumbai" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="inst-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-label-sm">ZTCC MUMBAI</span>
+                <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums">MUMBAI</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-light-on-surface">KEM &amp; Seth GSMC</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">
+                Authorised public transplant hospital and Anatomy Department accepting registered whole-body donations.
+              </p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-label-sm text-light-on-surface tabular-nums">022-2410-7000</span>
+              <button type="button" class="inst-connect-btn inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-primary-container" data-inst-name="KEM Hospital &amp; Seth GSMC, Mumbai">
+                <span>View Desk</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Card 4 -->
+          <article data-category="eye" data-city="chennai" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="inst-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-label-sm">TRANSTAN</span>
+                <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums">CHENNAI</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-light-on-surface">Sankara Eye Bank</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">
+                24/7 home-visit corneal retrieval team serving Chennai and surrounding districts within the 6-hour window.
+              </p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-label-sm text-light-on-surface tabular-nums">044-2827-1616</span>
+              <button type="button" class="inst-connect-btn inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-primary-container" data-inst-name="Sankara Nethralaya Eye Bank, Chennai">
+                <span>View Desk</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Card 5 -->
+          <article data-category="eye" data-city="bengaluru" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="inst-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-label-sm">EBAI ACCREDITED</span>
+                <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums">BENGALURU</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-light-on-surface">Narayana Eye Bank</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">
+                Dr. Rajkumar Eye Bank with 24/7 mobile corneal collection and grief-support counsellors for families.
+              </p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-label-sm text-light-on-surface tabular-nums">080-6612-1300</span>
+              <button type="button" class="inst-connect-btn inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-primary-container" data-inst-name="Narayana Nethralaya Eye Bank, Bengaluru">
+                <span>View Desk</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Card 6 -->
+          <article data-category="college" data-city="new delhi" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="inst-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-label-sm">ANATOMY ACT</span>
+                <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums">NEW DELHI</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-light-on-surface">MAMC Anatomy Cell</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">
+                Dedicated Body Donation Cell (Dehdaan) providing advance will registration and dignified institutional handover.
+              </p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-label-sm text-light-on-surface tabular-nums">011-2323-9271</span>
+              <button type="button" class="inst-connect-btn inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-primary-container" data-inst-name="Maulana Azad Medical College, New Delhi">
+                <span>View Desk</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+        <div id="show-more-wrap" class="hidden justify-center pt-2">
+          <button type="button" id="show-more-inst-btn" class="px-6 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-lg text-light-on-surface hover:border-light-primary transition-colors duration-state-change">
+            Show All Matching Hospitals
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface-container-low border-t border-light-outline-variant py-10">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-lg">
+        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-headline text-title-lg text-light-on-surface" data-i18n="brandTitle">ANGDAAN CONNECT</span>
+            <p class="font-body text-body-sm text-light-on-surface-variant max-w-md" data-i18n="footerDesc">
+              Information, guidance &amp; demo institutional connection aligned with NOTTO, SOTTO, ROTTO, and THOA (1994). Not a government registration portal or medical service.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-lg font-mono text-label-sm text-light-on-surface-variant tabular-nums">
+            <span data-i18n="footerNotto">NOTTO HELPLINE: 1800-11-4770</span>
+            <span data-i18n="footerEye">EYE BANK: 1919</span>
+            <span data-i18n="footerEmergency">EMERGENCY: 112</span>
+          </div>
+        </div>
+        <div class="pt-4 border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md font-label text-label-md text-light-on-surface-variant">
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <button type="button" id="open-privacy-btn" data-i18n="footerPrivacy" class="hover:text-light-primary underline underline-offset-4">Privacy &amp; Disclaimer</button>
+            <a href="/sources" data-i18n="footerSources" class="hover:text-light-primary underline underline-offset-4">Official Sources Register</a>
+            <a href="https://notto.abdm.gov.in/" target="_blank" rel="noopener noreferrer" data-i18n="footerNottoPortal" class="hover:text-light-primary underline underline-offset-4">Official NOTTO Pledge Portal ↗</a>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <a href="/institution" data-i18n="footerInstPortal" class="px-3 py-1 rounded bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary text-light-on-surface">Institution Portal (Demo)</a>
+            <a href="/admin" data-i18n="footerAdminPortal" class="px-3 py-1 rounded bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary text-light-on-surface">Admin Portal (Demo)</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Guided Home-Death / Institution / Enquiry Action Modal -->
+  <div id="action-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-light-on-surface/50 p-4 overflow-y-auto" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md max-w-2xl w-full p-gutter-lg flex flex-col gap-gutter-md my-auto max-h-[90vh] overflow-y-auto">
+      <div class="flex items-start justify-between gap-gutter-sm border-b border-light-outline-variant pb-3">
+        <div class="flex flex-col gap-gutter-xs">
+          <span id="modal-eyebrow" class="font-mono text-label-sm text-light-error">24/7 GUIDED HOME-DEATH PROTOCOL</span>
+          <h3 id="modal-title" class="font-headline text-headline-md text-light-on-surface">Immediate Steps for Families</h3>
+        </div>
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" id="close-modal-btn" aria-label="Close dialog" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div id="modal-body" class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant"></div>
+      <div id="modal-footer" class="pt-3 border-t border-light-outline-variant flex items-center justify-end gap-gutter-sm">
+        <button type="button" id="modal-done-btn" class="px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/i18n.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
