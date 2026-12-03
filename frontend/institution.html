@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Institution Staff Portal (Demo) — ANGDAAN CONNECT</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'light-primary': '#983224',
+            'light-on-primary': '#FFFFFF',
+            'light-primary-container': '#B84A39',
+            'light-secondary': '#356856',
+            'light-on-secondary': '#FFFFFF',
+            'light-secondary-container': '#B5EBD5',
+            'light-on-secondary-container': '#1A4F3F',
+            'light-tertiary': '#005F5E',
+            'light-error': '#BA1A1A',
+            'light-error-container': '#FFDAD6',
+            'light-on-error-container': '#93000A',
+            'light-surface': '#FFF8F6',
+            'light-surface-container-lowest': '#FFFFFF',
+            'light-surface-container-low': '#FFF0EE',
+            'light-surface-container': '#FFE9E5',
+            'light-on-surface': '#241917',
+            'light-on-surface-variant': '#57423E',
+            'light-outline': '#8A716D',
+            'light-outline-variant': '#DEC0BB',
+            'light-inverse-surface': '#3A2D2B',
+            'light-inverse-on-surface': '#FFEDEA'
+          },
+          fontFamily: {
+            headline: ['"Newsreader"', 'serif'],
+            title: ['"Lato"', 'sans-serif'],
+            body: ['"Lato"', 'sans-serif'],
+            label: ['"Lato"', 'sans-serif'],
+            mono: ['"Red Hat Mono"', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Newsreader:opsz,wght@6..72,600&family=Red+Hat+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400&display=block" rel="stylesheet">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen flex flex-col antialiased">
+  <div class="bg-light-inverse-surface text-light-inverse-on-surface border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-6 py-2 flex flex-wrap items-center justify-between gap-4 font-mono text-xs">
+      <span>SIMULATED HACKATHON PORTAL · STRICT INSTITUTION ISOLATION ACTIVE</span>
+      <a href="/" class="underline hover:text-light-secondary-container">← Back to ANGDAAN CONNECT</a>
+    </div>
+  </div>
+
+  <header class="bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between gap-4">
+      <div>
+        <h1 class="font-headline text-2xl text-light-on-surface">Institution Staff Demo Portal</h1>
+        <p class="text-sm text-light-on-surface-variant">View only non-binding enquiries explicitly consented to your institution.</p>
+      </div>
+      <div id="session-controls" class="hidden items-center gap-3">
+        <span id="staff-badge" class="px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-xs"></span>
+        <button type="button" id="logout-btn" class="px-4 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-sm hover:border-light-primary">Sign Out</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl w-full mx-auto px-6 py-10 flex-1 flex flex-col gap-8">
+    <!-- Login View -->
+    <section id="login-section" class="max-w-lg w-full mx-auto bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-4">
+      <span class="font-mono text-xs text-light-primary">ROLE-BASED DEMO AUTHENTICATION</span>
+      <h2 class="font-headline text-xl">Sign in as Institution Staff</h2>
+      <p class="text-sm text-light-on-surface-variant">Synthetic hackathon accounts demonstrate strict server-side isolation: Institution A cannot access enquiries sent to Institution B.</p>
+      <div class="flex flex-wrap gap-2">
+        <button type="button" class="quick-login px-3 py-1.5 rounded bg-light-surface-container border border-light-outline-variant font-mono text-xs hover:border-light-primary" data-user="desk@kemmumbai.demo">Mumbai: KEM Hospital</button>
+        <button type="button" class="quick-login px-3 py-1.5 rounded bg-light-surface-container border border-light-outline-variant font-mono text-xs hover:border-light-primary" data-user="desk@fortismulund.demo">Mumbai: Fortis Mulund</button>
+        <button type="button" class="quick-login px-3 py-1.5 rounded bg-light-surface-container border border-light-outline-variant font-mono text-xs hover:border-light-primary" data-user="desk@rubyhall.demo">Pune: Ruby Hall</button>
+        <button type="button" class="quick-login px-3 py-1.5 rounded bg-light-surface-container border border-light-outline-variant font-mono text-xs hover:border-light-primary" data-user="desk@kempune.demo">Pune: KEM Pune</button>
+        <button type="button" class="quick-login px-3 py-1.5 rounded bg-light-surface-container border border-light-outline-variant font-mono text-xs hover:border-light-primary" data-user="desk@osmania.demo">Hyderabad: Osmania</button>
+        <button type="button" class="quick-login px-3 py-1.5 rounded bg-light-surface-container border border-light-outline-variant font-mono text-xs hover:border-light-primary" data-user="desk@nims.demo">Hyderabad: NIMS</button>
+        <button type="button" class="quick-login px-3 py-1.5 rounded bg-light-surface-container border border-light-outline-variant font-mono text-xs hover:border-light-primary" data-user="desk@gmctvm.demo">TVM: GMC Kerala</button>
+        <button type="button" class="quick-login px-3 py-1.5 rounded bg-light-surface-container border border-light-outline-variant font-mono text-xs hover:border-light-primary" data-user="desk@smsjaipur.demo">Jaipur: SMS</button>
+      </div>
+      <form id="login-form" class="flex flex-col gap-3">
+        <label class="flex flex-col gap-1"><span class="font-label text-sm">Hospital Email or Username</span><input id="login-user" type="text" required placeholder="e.g. desk@kemmumbai.demo" class="px-3 py-2 rounded border border-light-outline-variant bg-light-surface"></label>
+        <label class="flex flex-col gap-1"><span class="font-label text-sm">Password</span><input id="login-pass" type="password" required class="px-3 py-2 rounded border border-light-outline-variant bg-light-surface"></label>
+        <p id="login-error" class="hidden text-sm text-light-error"></p>
+        <button type="submit" class="py-2.5 px-4 rounded bg-light-primary text-light-on-primary font-label text-sm hover:bg-light-primary-container">Sign In to Demo Desk</button>
+      </form>
+    </section>
+
+    <!-- Dashboard View -->
+    <section id="dashboard-section" class="hidden flex-col gap-8">
+      <div class="p-4 rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <span class="font-mono text-xs text-light-secondary">PRIVACY &amp; COMPLIANCE GUARD</span>
+          <p class="text-sm text-light-on-surface mt-0.5">Enquiries shown here are non-binding requests only (never labelled legally registered or pledged). Bulk export of phone numbers is disabled.</p>
+        </div>
+        <button type="button" id="refresh-portal-btn" class="px-4 py-2 rounded bg-light-secondary text-light-on-secondary font-label text-sm">Refresh Queue</button>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div class="lg:col-span-8 flex flex-col gap-6">
+          <div class="flex flex-col gap-3">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="font-headline text-xl text-light-error">Raise Hand Alerts (Expired Donor Notifications)</h2>
+              <span class="font-mono text-xs px-2.5 py-0.5 rounded-full bg-light-error-container text-light-on-error-container">SIMULATED DEMO</span>
+            </div>
+            <div id="raise-hand-list" class="flex flex-col gap-4"></div>
+          </div>
+          <div class="flex flex-col gap-3 pt-2 border-t border-light-outline-variant">
+            <h2 class="font-headline text-xl">Scoped Whole-Body Enquiry Queue (Pre-Death)</h2>
+            <div id="enquiry-list" class="flex flex-col gap-4"></div>
+          </div>
+        </div>
+        <div class="lg:col-span-4 flex flex-col gap-4">
+          <h2 class="font-headline text-xl">Simulated Notifications</h2>
+          <div id="notification-list" class="flex flex-col gap-3"></div>
+          <h2 class="font-headline text-xl pt-4">My Desk Audit Trail</h2>
+          <div id="audit-list" class="flex flex-col gap-2"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var loginSec = document.getElementById("login-section");
+      var dashSec = document.getElementById("dashboard-section");
+      var sessControls = document.getElementById("session-controls");
+      var staffBadge = document.getElementById("staff-badge");
+      var loginErr = document.getElementById("login-error");
+
+      function esc(s) {
+        return String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+      }
+
+      document.querySelectorAll(".quick-login").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          document.getElementById("login-user").value = btn.getAttribute("data-user");
+          document.getElementById("login-pass").value = "DemoStaff!2026";
+        });
+      });
+
+      function loadPortalData() {
+        Promise.all([
+          fetch("/api/portal/raise-hand").then(function (r) { return r.json(); }),
+          fetch("/api/portal/enquiries").then(function (r) { return r.json(); }),
+          fetch("/api/portal/notifications").then(function (r) { return r.json(); }),
+          fetch("/api/portal/audit").then(function (r) { return r.json(); })
+        ]).then(function (results) {
+          renderRaiseHand(results[0] || []);
+          renderEnquiries(results[1] || []);
+          renderNotifications(results[2] || []);
+          renderAudit(results[3] || []);
+        });
+      }
+
+      function renderRaiseHand(items) {
+        var box = document.getElementById("raise-hand-list");
+        if (!items.length) {
+          box.innerHTML = '<div class="p-5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-sm text-light-on-surface-variant">No Raise Hand alerts routed to your hospital or city yet.</div>';
+          return;
+        }
+        box.innerHTML = items.map(function (item) {
+          var isWhole = item.pathway_type === "whole_body";
+          var scopeBadge = isWhole
+            ? '<span class="font-mono text-xs px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-primary border border-light-outline-variant">WHOLE-BODY · CITY ALERT (' + esc(item.city) + ")</span>"
+            : '<span class="font-mono text-xs px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container">ORGAN / TISSUE · SELECTED YOU</span>';
+          var actionsHtml = "";
+          if (item.can_accept) {
+            actionsHtml =
+              '<div class="flex flex-wrap items-center gap-2 pt-2 border-t border-light-outline-variant">' +
+              '<button type="button" class="rh-accept-btn px-4 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-sm hover:bg-light-primary-container" data-id="' + item.raise_hand_id + '">Accept Request (Contact Family &amp; Verify)</button>' +
+              '<button type="button" class="rh-decline-btn px-3 py-1.5 rounded bg-light-surface border border-light-outline-variant font-label text-sm hover:border-light-error" data-id="' + item.raise_hand_id + '">Unable to Accept</button>' +
+              "</div>";
+          } else if (item.can_update) {
+            actionsHtml =
+              '<div class="flex flex-wrap items-center gap-2 pt-2 border-t border-light-outline-variant">' +
+              '<select class="rh-status-sel px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface text-sm" data-id="' + item.raise_hand_id + '">' +
+              '<option value="Sample / Suitability Check Scheduled"' + (item.status === "Sample / Suitability Check Scheduled" ? " selected" : "") + ">Sample / Suitability Check Scheduled</option>" +
+              '<option value="Coordinated / Closed">Coordinated / Closed</option>' +
+              '<option value="Unable to Accept">Unable to Accept</option>' +
+              "</select>" +
+              '<button type="button" class="rh-update-btn px-4 py-1.5 rounded bg-light-secondary text-light-on-secondary font-label text-sm" data-id="' + item.raise_hand_id + '">Update Progress</button>' +
+              "</div>";
+          }
+
+          return (
+            '<article class="p-5 rounded-md border-2 border-light-outline-variant bg-light-surface-container-lowest flex flex-col gap-3">' +
+            '<div class="flex flex-wrap items-center justify-between gap-2">' +
+            '<div class="flex flex-wrap items-center gap-2">' +
+            '<span class="font-mono text-xs px-2.5 py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-bold">' + esc(item.reference_code) + "</span>" +
+            scopeBadge +
+            "</div>" +
+            '<span class="font-mono text-xs font-bold text-light-primary">' + esc(item.status.toUpperCase()) + "</span>" +
+            "</div>" +
+            '<div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">' +
+            "<div><strong>Family Contact:</strong> " + esc(item.family_contact_name) + "</div>" +
+            "<div><strong>Mobile:</strong> <span class='font-mono'>" + esc(item.mobile_number) + "</span></div>" +
+            "<div><strong>Location:</strong> " + esc(item.city) + ", " + esc(item.district) + "</div>" +
+            "<div><strong>Death Cert (Form 4/4A):</strong> " + esc(item.death_certificate_status) + "</div>" +
+            "</div>" +
+            (item.note ? '<p class="text-sm bg-light-surface-container-low p-2.5 rounded border border-light-outline-variant">' + esc(item.note) + "</p>" : "") +
+            actionsHtml +
+            "</article>"
+          );
+        }).join("");
+
+        box.querySelectorAll(".rh-accept-btn").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var id = btn.getAttribute("data-id");
+            fetch("/api/portal/raise-hand/" + id + "/action", {
+              method: "PATCH",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ status: "Accepted (Contacting Family)" })
+            }).then(function () { loadPortalData(); });
+          });
+        });
+        box.querySelectorAll(".rh-decline-btn").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var id = btn.getAttribute("data-id");
+            fetch("/api/portal/raise-hand/" + id + "/action", {
+              method: "PATCH",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ status: "Unable to Accept" })
+            }).then(function () { loadPortalData(); });
+          });
+        });
+        box.querySelectorAll(".rh-update-btn").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var id = btn.getAttribute("data-id");
+            var sel = box.querySelector('.rh-status-sel[data-id="' + id + '"]');
+            fetch("/api/portal/raise-hand/" + id + "/action", {
+              method: "PATCH",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ status: sel.value })
+            }).then(function () { loadPortalData(); });
+          });
+        });
+      }
+
+      function renderEnquiries(items) {
+        var box = document.getElementById("enquiry-list");
+        if (!items.length) {
+          box.innerHTML = '<div class="p-6 rounded border border-light-outline-variant bg-light-surface-container-lowest text-sm text-light-on-surface-variant">No consented enquiries routed to your institution yet. Submit one from the home page to test isolation.</div>';
+          return;
+        }
+        var statuses = ["New enquiry", "Contacted", "Official process explained", "Closed"];
+        box.innerHTML = items.map(function (item) {
+          var withdrawn = item.status === "Withdrawn";
+          var options = statuses.map(function (st) {
+            return '<option value="' + st + '" ' + (item.status === st ? "selected" : "") + ">" + st + "</option>";
+          }).join("");
+          return (
+            '<article class="p-5 rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex flex-col gap-3">' +
+            '<div class="flex flex-wrap items-center justify-between gap-2">' +
+            '<span class="font-mono text-xs px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container">' + esc(item.reference_code) + "</span>" +
+            '<span class="font-mono text-xs ' + (withdrawn ? "text-light-error font-bold" : "text-light-primary") + '">' + esc(item.status.toUpperCase()) + "</span>" +
+            "</div>" +
+            '<div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">' +
+            "<div><strong>Name:</strong> " + esc(item.submitter_name) + "</div>" +
+            "<div><strong>Mobile:</strong> <span class='font-mono'>" + esc(item.mobile_number) + "</span></div>" +
+            "<div><strong>Location:</strong> " + esc(item.city) + ", " + esc(item.district) + "</div>" +
+            "<div><strong>Preferred:</strong> " + esc(item.preferred_contact_method) + "</div>" +
+            "</div>" +
+            (item.message ? '<p class="text-sm bg-light-surface-container-low p-2.5 rounded border border-light-outline-variant">' + esc(item.message) + "</p>" : "") +
+            '<div class="text-xs font-mono text-light-outline">Explicit consent timestamp: ' + esc(item.consent_timestamp) + "</div>" +
+            (!withdrawn
+              ? '<div class="flex flex-wrap items-center gap-2 pt-2 border-t border-light-outline-variant">' +
+                '<select class="status-select px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface text-sm" data-id="' + item.recipient_id + '">' + options + "</select>" +
+                '<button type="button" class="save-status-btn px-4 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-sm" data-id="' + item.recipient_id + '">Update Status</button>' +
+                "</div>"
+              : '<div class="text-xs text-light-error font-bold pt-2 border-t border-light-outline-variant">Withdrawn by submitter — further contact blocked.</div>') +
+            "</article>"
+          );
+        }).join("");
+
+        box.querySelectorAll(".save-status-btn").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var id = btn.getAttribute("data-id");
+            var sel = box.querySelector('.status-select[data-id="' + id + '"]');
+            fetch("/api/portal/enquiries/" + id + "/status", {
+              method: "PATCH",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ status: sel.value })
+            }).then(function () { loadPortalData(); });
+          });
+        });
+      }
+
+      function renderNotifications(items) {
+        var box = document.getElementById("notification-list");
+        if (!items.length) {
+          box.innerHTML = '<div class="p-4 rounded border border-light-outline-variant bg-light-surface-container-lowest text-xs text-light-outline">No simulated notifications yet.</div>';
+          return;
+        }
+        box.innerHTML = items.map(function (n) {
+          return '<div class="p-3 rounded border border-light-outline-variant bg-light-surface-container-lowest text-xs flex flex-col gap-1">' +
+            '<span class="font-mono text-light-tertiary font-bold">' + esc(n.title) + "</span>" +
+            '<p class="text-light-on-surface-variant">' + esc(n.body) + "</p>" +
+            "</div>";
+        }).join("");
+      }
+
+      function renderAudit(items) {
+        var box = document.getElementById("audit-list");
+        if (!items.length) {
+          box.innerHTML = '<div class="p-3 rounded border border-light-outline-variant bg-light-surface-container-lowest text-xs text-light-outline">No audit actions recorded yet.</div>';
+          return;
+        }
+        box.innerHTML = items.slice(0, 8).map(function (a) {
+          return '<div class="p-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-xs font-mono">' +
+            esc(a.action) + " · " + esc(a.entity_type) + "#" + esc(a.entity_id) +
+            "</div>";
+        }).join("");
+      }
+
+      function showDashboard(user) {
+        if (user.role !== "institution_staff") {
+          loginErr.textContent = "Please sign in with an Institution Staff account (e.g. staff_bmcri).";
+          loginErr.classList.remove("hidden");
+          return;
+        }
+        loginSec.classList.add("hidden");
+        dashSec.classList.remove("hidden");
+        dashSec.classList.add("flex");
+        sessControls.classList.remove("hidden");
+        sessControls.classList.add("flex");
+        staffBadge.textContent = user.institution_name + " (" + (user.email || user.username) + ")";
+        loadPortalData();
+      }
+
+      document.getElementById("login-form").addEventListener("submit", function (e) {
+        e.preventDefault();
+        loginErr.classList.add("hidden");
+        fetch("/api/auth/login", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            username: document.getElementById("login-user").value,
+            password: document.getElementById("login-pass").value
+          })
+        }).then(function (r) {
+          return r.json().then(function (b) { return { ok: r.ok, b: b }; });
+        }).then(function (res) {
+          if (!res.ok) {
+            loginErr.textContent = res.b.detail || "Sign in failed.";
+            loginErr.classList.remove("hidden");
+            return;
+          }
+          showDashboard(res.b);
+        });
+      });
+
+      document.getElementById("logout-btn").addEventListener("click", function () {
+        fetch("/api/auth/logout", { method: "POST" }).then(function () { window.location.reload(); });
+      });
+
+      document.getElementById("refresh-portal-btn").addEventListener("click", loadPortalData);
+
+      fetch("/api/auth/me").then(function (r) {
+        if (r.ok) return r.json().then(showDashboard);
+      });
+    })();
+  </script>
+</body>
+</html>
